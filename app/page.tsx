@@ -98,7 +98,7 @@ export default function Home() {
     setTitle('')
     setUrl('')
 
-    // ✅ show success popup
+    //  show success popup
     setShowPopup(true)
     setTimeout(() => setShowPopup(false), 2000)
   }
@@ -199,10 +199,10 @@ export default function Home() {
           </>
         )}
 
-        {/* ✅ SUCCESS POPUP */}
+        {/*  SUCCESS POPUP */}
         {showPopup && (
           <div className="fixed top-5 right-5 rounded bg-green-600 px-4 py-2 text-white shadow-lg">
-            ✅ Bookmark added successfully
+             Bookmark added successfully
           </div>
         )}
       </main>
